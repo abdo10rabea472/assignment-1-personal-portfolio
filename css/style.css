@@ -1,0 +1,184 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.contener{
+    width: 80%;
+    padding: 20px 10px;
+    margin: auto;
+}
+
+body {
+    background-color: #e5ecf6;
+}
+
+header {
+    background-color: #18487b;
+    color: #ffffff;
+    text-align: center;
+    width: 100%;
+    border: 1px solid #2a5685;
+    border-radius: 25px;
+    padding: 20px 0;
+    margin-bottom: 40px;
+
+}
+
+header a {
+    color: #ffffff;
+    display: inline-block;
+    background-color: #2a5685;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin: 5px;
+    border-radius: 50px;
+    border: 1px solid #427593;
+}
+
+header p {
+    color: #b9cfe7;
+    font-size: 21px;
+}
+
+.section {
+    background-color: #fffcfc;
+    border-radius: 25px;
+    margin-bottom: 40px;
+    padding: 10px 40px;
+}
+
+.experience,
+.skills {
+    padding-bottom: 50px;
+}
+
+.about h2,
+.skills h2 {
+    border-bottom: 2px solid #dceeff;
+    padding-bottom: 10px;
+    font-size: 30px;
+    color: #174d85;
+}
+
+.about-Info {
+    padding: 20px 20px;
+}
+
+.about-Info img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid #dceeff;
+    float: left;
+    margin-right: 25px;
+}
+
+.info a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    margin-top: 5px;
+    background-color: #0b65ad;
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: 1px solid #426993;
+}
+
+span {
+    color: #0b65ad;
+}
+
+.skills h2 {
+    color: #174d85;
+}
+
+.skills-container {
+    width: 100%;
+    float: left;
+}
+
+.card {
+    font-size: 21px;
+    background: #f5f9ff;
+    padding: 15px;
+    border-radius: 30px;
+    width: 23%;
+    float: left;
+    margin: 1%;
+}
+
+.clear {
+    clear: both;
+}
+
+.card h3 {
+    color: #1670c5;
+}
+
+.experience h2 {
+    color: #0b4a8c;
+    border-bottom: 1px solid #dceeff;
+    padding-bottom: 10px;
+}
+
+.card-experience {
+    background: #f8fbff;
+    border: 1px solid #e1ecf7;
+    border-left: 5px solid #0066b2;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 25px;
+    color: #333;
+}
+
+.card-experience-info {
+    margin-bottom: 15px;
+}
+
+.card-experience-info img {
+    width: 65px;
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #dceeff;
+    border-radius: 14px;
+    float: left;
+    margin-right: 20px;
+}
+
+.contact {
+    background-color: #18487b;
+    color: #ffffff;
+    border: 1px solid #2a5685;
+    border-radius: 25px;
+    margin-bottom: 40px;
+    padding: 10px 40px;
+}
+
+.contact h2 {
+    border-bottom: 1px solid #6cb1f2;
+    padding-bottom: 10px;
+    font-size: 30px;
+}
+
+.linked-social a {
+    color: #ffffff;
+    display: inline-block;
+    background-color: #2a5685;
+    padding: 10px 20px;
+    text-decoration: none;
+    margin: 5px;
+    border-radius: 10px;
+    border: 1px solid #427593;
+}
+
+.footer {
+    text-align: center;
+    font-size: 25px;
+    background-color: #071a35;
+    color: #ffffff;
+    border: 1px solid #2a5685;
+    border-radius: 25px;
+    margin-bottom: 40px;
+    padding: 10px 40px;
+}
